@@ -1,0 +1,357 @@
+[
+  {
+    "id": "fb-post-agent",
+    "title": "FB Post Agent",
+    "tagline": "Topic do, AI Facebook posts banakar pages par schedule karta hai",
+    "category": "Gen AI",
+    "description": "Ek topic dene par alag-alag agents trends dekhte hain, post ideas banate hain, Hinglish mein likhte hain, check karte hain aur caption + hashtags ke saath photo card taiyar karte hain. Posts aapke Facebook pages par schedule ho jaati hain.",
+    "what_i_did": [
+      "5 AI agents banaye: Trend, Planner, Writer, Checker, Caption & Hashtag",
+      "Gemini se text aur Cloudflare FLUX se photo banwayi",
+      "Facebook pages par din aur time ke hisaab se scheduling",
+      "Keys ko password se lock karke save karne ka system"
+    ],
+    "tech": [
+      "Python",
+      "Streamlit",
+      "Gemini",
+      "Cloudflare FLUX",
+      "Facebook Graph API",
+      "AI Agents"
+    ],
+    "live": "https://fb-post-agent.streamlit.app/",
+    "github": "https://github.com/paramcgwala-crypto/fb-post-agent",
+    "cover": "media/fb-post-agent/_cover.jpg",
+    "files": [],
+    "featured": true
+  },
+  {
+    "id": "gadbadpakdo",
+    "title": "GadbadPakdo",
+    "tagline": "Stock, cash aur entry ki gadbad, row-level proof ke saath",
+    "category": "Gen AI",
+    "description": "Local business ke records mein stock, supplier bill aur cash/UPI ke mismatch dhoondhta hai, aur har finding ke saath date, item, calculation aur file ki row dikhata hai.",
+    "what_i_did": [
+      "10-step pipeline banayi; mismatch checks deterministic code se hote hain",
+      "LLM sirf column mapping (zaroorat par) aur findings par chat ke liye",
+      "CSV report aur WhatsApp/Gmail summary share",
+      "Khud banaye sample data ke 6 mein se 6 planted errors pakde (chhota synthetic test)"
+    ],
+    "tech": [
+      "Python",
+      "Streamlit",
+      "pandas",
+      "Plotly",
+      "Groq LLM"
+    ],
+    "live": "https://gadbadpakdo.streamlit.app/",
+    "github": "https://github.com/paramcgwala-crypto/gadbadpakdo",
+    "cover": "media/gadbadpakdo/_cover.jpg",
+    "files": [],
+    "featured": true
+  },
+  {
+    "id": "bahi-ai",
+    "title": "BahiAI",
+    "tagline": "Register ki photo se digital ledger aur dashboard",
+    "category": "Gen AI",
+    "description": "Register page ki photo, screenshot ya PDF ko vision AI padhta hai. Har entry verify karne ke baad dashboard aur Excel export milta hai.",
+    "what_i_did": [
+      "Vision AI se register photos padhne ka flow",
+      "Petrol pump sale/shift, udhaar khata jaise templates",
+      "Data cleaning, duplicate hatana aur total ka milaan",
+      "Staff, fuel, pump aur ghante ke hisaab se charts"
+    ],
+    "tech": [
+      "Python",
+      "Streamlit",
+      "Groq Vision",
+      "pandas",
+      "Plotly"
+    ],
+    "live": "https://bahi-ai.streamlit.app",
+    "github": "https://github.com/paramcgwala-crypto/bahi-ai",
+    "cover": "media/bahi-ai/_cover.jpg",
+    "files": [],
+    "featured": true
+  },
+  {
+    "id": "redline",
+    "title": "Redline: AI Code Reviewer",
+    "tagline": "Pull request ke bugs line number aur fix ke saath",
+    "category": "Gen AI",
+    "description": "Git diff ya GitHub PR link do; AI bug ki line, wajah aur fix batata hai. Review Markdown mein download ya PR par comment ho sakta hai.",
+    "what_i_did": [
+      "Sirf added lines ki findings rakhi taaki line number galat na aaye",
+      "AI ko bhejne se pehle common secrets mask kiye (best effort)",
+      "GitHub API se PR comments",
+      "Khud banaye test set par 30/30 planted bugs pakde"
+    ],
+    "tech": [
+      "Python",
+      "Streamlit",
+      "Groq LLM",
+      "GitHub API"
+    ],
+    "live": "https://redline-code-reviewer.streamlit.app",
+    "github": "https://github.com/paramcgwala-crypto/redline-ai-code-reviewer",
+    "cover": "media/redline/_cover.jpg",
+    "files": [],
+    "featured": true
+  },
+  {
+    "id": "pdfpilot",
+    "title": "PDFPilot AI",
+    "tagline": "PDF se sawaal poochho, page number ke saath jawab",
+    "category": "Gen AI",
+    "description": "RAG app jo text PDF se jawab deta hai, page citation dikhata hai aur jawab na ho to saaf bol deta hai.",
+    "what_i_did": [
+      "PDF ko chunks mein todkar bge-small embeddings banaye",
+      "FAISS vector search + Groq LLM",
+      "Page citations aur 'document mein nahi hai' wala jawab"
+    ],
+    "tech": [
+      "Python",
+      "Streamlit",
+      "RAG",
+      "FAISS",
+      "bge-small",
+      "Groq LLM"
+    ],
+    "live": "https://pdfpilot-ai.streamlit.app",
+    "github": "https://github.com/paramcgwala-crypto/rag-pdf-chat",
+    "cover": "media/pdfpilot/_cover.jpg",
+    "files": [],
+    "featured": false
+  },
+  {
+    "id": "sheetdoctor",
+    "title": "SheetDoctor AI",
+    "tagline": "Gandi Excel/CSV ko saaf karne wala doctor",
+    "category": "Gen AI",
+    "description": "File ka health score aur cell-level problem report deta hai; aapke approve karne par hi fix karta hai.",
+    "what_i_did": [
+      "Spaces, duplicates, number/date format aur capitalisation ke fixes",
+      "Hindi, Hinglish ya English mein data rules",
+      "AI spelling suggestions, approval ke baad hi lagte hain",
+      "Fix recipe save karke agle mahine dobara use"
+    ],
+    "tech": [
+      "Python",
+      "Streamlit",
+      "pandas",
+      "openpyxl",
+      "Groq LLM"
+    ],
+    "live": "https://sheetdoctor-ai.streamlit.app",
+    "github": "https://github.com/paramcgwala-crypto/sheetdoctor-ai",
+    "cover": "media/sheetdoctor/_cover.jpg",
+    "files": [],
+    "featured": false
+  },
+  {
+    "id": "job-agent",
+    "title": "Job Agent",
+    "tagline": "Resume padhkar jobs dhoondhe, score kare, cover letter likhe",
+    "category": "Gen AI",
+    "description": "AI assistant jo resume se India ki jobs dhoondhta hai, har match ko score karta hai aur applications track karta hai. Submit hamesha user karta hai.",
+    "what_i_did": [
+      "SerpApi (Google Jobs) se job search",
+      "Groq model se match scoring aur cover letter",
+      "Application tracker",
+      "Playwright se local form fill mein madad"
+    ],
+    "tech": [
+      "Python",
+      "Streamlit",
+      "Groq LLM",
+      "SerpApi",
+      "Playwright"
+    ],
+    "live": "https://naukri-pilot.streamlit.app",
+    "github": "https://github.com/paramcgwala-crypto/job-agent",
+    "cover": "media/job-agent/_cover.jpg",
+    "files": [],
+    "featured": false
+  },
+  {
+    "id": "insightpilot",
+    "title": "InsightPilot AI",
+    "tagline": "Excel/CSV/JSON daalo, interactive dashboard pao",
+    "category": "Data Analytics",
+    "description": "Columns ke type khud pehchaan kar KPI cards, trends aur advanced charts banata hai.",
+    "what_i_did": [
+      "KPI cards, trend, donut, treemap, heatmap",
+      "Pareto, waterfall, funnel jaise advanced charts",
+      "Chart par click karke filter; saaf data download"
+    ],
+    "tech": [
+      "Python",
+      "Streamlit",
+      "pandas",
+      "Plotly"
+    ],
+    "live": "https://insightpilot-data.streamlit.app",
+    "github": "https://github.com/paramcgwala-crypto/insightpilot-ai",
+    "cover": "media/insightpilot/_cover.jpg",
+    "files": [],
+    "featured": false
+  },
+  {
+    "id": "amazon-powerbi",
+    "title": "Amazon India Sales Analytics",
+    "tagline": "5-page Power BI dashboard, 1,28,975 order lines",
+    "category": "Data Analytics",
+    "description": "Amazon India ke sales data ka Power BI aur Excel dashboard, SQL analysis ke saath.",
+    "what_i_did": [
+      "DAX calendar model aur MoM Growth, Avg Daily Sales, Cancellation Rate measures",
+      "pandas mein cleaning aur 48 SQL queries",
+      "₹7.03 Cr net sales, 1.01 lakh orders, AOV ₹694.55",
+      "June sales May se 10.3% kam; Set + Kurta ~77% revenue",
+      "Cancellation: Merchant 17.5% vs Amazon 12.8%"
+    ],
+    "tech": [
+      "Power BI",
+      "DAX",
+      "SQL",
+      "Python",
+      "Excel"
+    ],
+    "live": "",
+    "github": "https://github.com/paramcgwala-crypto/Data-Analytics-Portfolio/tree/main/power_bi/Power%20bi%20Amazon%20data%20analatics",
+    "cover": "media/amazon-powerbi/_cover.jpg",
+    "files": [
+      "media/amazon-powerbi/1 Overview.png",
+      "media/amazon-powerbi/2 Sales trend.png",
+      "media/amazon-powerbi/3 Products.png",
+      "media/amazon-powerbi/4 Cancellations.png",
+      "media/amazon-powerbi/5 Geography.png",
+      "media/amazon-powerbi/Excel dashboard.png"
+    ],
+    "featured": true
+  },
+  {
+    "id": "neet-analysis",
+    "title": "NEET Marks Analysis",
+    "tagline": "23.3 lakh records, states, cities aur 4,750 centres",
+    "category": "Data Analytics",
+    "description": "NEET marks data ka validation, SQL ranking aur dashboards.",
+    "what_i_did": [
+      "23.3 lakh records validate kiye",
+      "MySQL CTEs aur window functions se ranking",
+      "5-page Power BI aur Excel dashboard",
+      "Average 217.2 vs median 163: skewed distribution"
+    ],
+    "tech": [
+      "Python",
+      "MySQL",
+      "Power BI",
+      "Excel"
+    ],
+    "live": "",
+    "github": "https://github.com/paramcgwala-crypto/Data-Analytics-Portfolio/tree/main/power_bi/Power%20bi%20Neet%20data",
+    "cover": "media/neet-analysis/_cover.jpg",
+    "files": [
+      "media/neet-analysis/1 Overview.png",
+      "media/neet-analysis/2 States.png",
+      "media/neet-analysis/3 Map.png",
+      "media/neet-analysis/4 Centres.png",
+      "media/neet-analysis/5 Insights.png"
+    ],
+    "featured": false
+  },
+  {
+    "id": "online-retail",
+    "title": "Online Retail Sales Dashboard",
+    "tagline": "5.4 lakh transactions se Excel dashboard",
+    "category": "Data Analytics",
+    "description": "UCI online retail data ko clean karke Excel Data Model dashboard.",
+    "what_i_did": [
+      "~5.2 lakh sales rows taiyar ki",
+      "Data Model pivots",
+      "£9.56M revenue, 18,956 orders, UK ~84%",
+      "November peak (~£1.45M), peak time 10 AM–3 PM"
+    ],
+    "tech": [
+      "Python",
+      "Excel",
+      "Data Model"
+    ],
+    "live": "",
+    "github": "https://github.com/paramcgwala-crypto/Data-Analytics-Portfolio/tree/main/Excel/Online_Retail_End_To_End_Project",
+    "cover": "media/online-retail/_cover.jpg",
+    "files": [
+      "media/online-retail/Dashboard.png"
+    ],
+    "featured": false
+  },
+  {
+    "id": "amazon-tableau",
+    "title": "Amazon India Sales Analysis",
+    "tagline": "7-worksheet Tableau dashboard with Pareto",
+    "category": "Data Analytics",
+    "description": "Tableau mein LOD, table calculations aur parameters wala dashboard.",
+    "what_i_did": [
+      "7 worksheets ka dashboard",
+      "Pareto: 27.7% SKUs se 80% net sales"
+    ],
+    "tech": [
+      "Tableau",
+      "LOD",
+      "Parameters"
+    ],
+    "live": "",
+    "github": "https://github.com/paramcgwala-crypto/Data-Analytics-Portfolio/tree/main/tableu/Amazon_sales_Project_of_tableu",
+    "cover": "media/amazon-tableau/_cover.jpg",
+    "files": [
+      "media/amazon-tableau/Dashboard 1.png",
+      "media/amazon-tableau/Dashboard 2.png"
+    ],
+    "featured": false
+  },
+  {
+    "id": "sales-tableau",
+    "title": "Sales Performance Dashboard",
+    "tagline": "Tableau Public par live sales dashboard",
+    "category": "Data Analytics",
+    "description": "600 orders ka sales performance dashboard.",
+    "what_i_did": [
+      "600 orders analyse kiye",
+      "Electronics ~80% sales",
+      "Festive season stocking ki salah"
+    ],
+    "tech": [
+      "Tableau"
+    ],
+    "live": "https://public.tableau.com/app/profile/parmeet.singh2235/viz/SalesDatadashboardintableu/SalesDashboard",
+    "github": "https://github.com/paramcgwala-crypto/Data-Analytics-Portfolio",
+    "cover": "media/sales-tableau/_cover.jpg",
+    "files": [],
+    "featured": false
+  },
+  {
+    "id": "dubai-price",
+    "title": "Dubai Property Price Prediction",
+    "tagline": "1,14,069 sales par price prediction model",
+    "category": "Machine Learning",
+    "description": "Dubai residential property ka price estimate karne wala ML app.",
+    "what_i_did": [
+      "1,14,069 residential sales par model",
+      "15 engineered features",
+      "Best R² 0.816",
+      "Streamlit app deploy"
+    ],
+    "tech": [
+      "Python",
+      "scikit-learn",
+      "Streamlit"
+    ],
+    "live": "https://dubai-price-predictor.streamlit.app/",
+    "github": "https://github.com/paramcgwala-crypto/Data-Analytics-Portfolio/tree/main/Python-%20End-TO%20-%20End-%20Project",
+    "cover": "media/dubai-price/_cover.jpg",
+    "files": [
+      "media/dubai-price/App screenshot.png"
+    ],
+    "featured": false
+  }
+]
